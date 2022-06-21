@@ -1,6 +1,4 @@
-# DB 설계
-
-### Entities(Object) 도출  
+## Entities(Object) 도출  
 
 **Entity**
 * 게시글
