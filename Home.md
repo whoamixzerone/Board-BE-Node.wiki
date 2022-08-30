@@ -15,7 +15,7 @@ typeorm도 찾다 보니 공식 깃허브에 후원?이 부족해 메인 개발�
 18년도에 작성이 되어있는데 아직 글이 있는 거 보니 업데이트가 느린 부분이 있지 않나 싶다.  
 하지만 개인 공부이기 때문에 typescript와 typeorm이 잘 맞는다고 하니 typeorm으로 진행하기로 결정했다.
 위의 이슈 내용도 아래의 링크에서 확인할 수 있다.  
-> [공식 깃허브](https://sequelize.org/docs/v6/other-topics/typescript/)
+> [공식 깃허브](https://github.com/typeorm/typeorm/issues/3267)
 
 
 
