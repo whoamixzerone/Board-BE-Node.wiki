@@ -1,5 +1,24 @@
 Welcome to the Board-BE-Node wiki!
 
+## 기술 Issues
+* ORM Issue
+
+1차 개발에서는 Sequelize orm 사용하여 개발을 진행  
+2차 개발에서는 Typescript 도입하면서 Sequelize도 typescript를 지원하지만, 다른 라이브러리를 설치해야 한다.  
+그리고 결정적으로 공식 문서에서 1년 동안 지원 후 반응?을 보고 계속 지원할지 말지를 결정하는 것 같다.  
+자세한 내용은 공식 문서에 나와있다. 아래의 링크에서 확인
+> [공식 문서](https://sequelize.org/docs/v6/other-topics/typescript/)
+
+그리고 typescript와 많이 연관돼서 검색되는 것들이 Typeorm, Prisma였다.
+개인적으로 Typeorm이 사용 방법이 간편해 보였고, 사람들이 더 많이 사용했다. 그리고 typeorm이 typescript로 구성되어 있다고 한다.
+typeorm도 찾다 보니 공식 깃허브에 후원?이 부족해 메인 개발자들이 부족해 개발 진행이 더디다고 얘기가 있다.  
+18년도에 작성이 되어있는데 아직 글이 있는 거 보니 업데이트가 느린 부분이 있지 않나 싶다.  
+하지만 개인 공부이기 때문에 typescript와 typeorm이 잘 맞는다고 하니 typeorm으로 진행하기로 결정했다.
+위의 이슈 내용도 아래의 링크에서 확인할 수 있다.  
+> [공식 깃허브](https://sequelize.org/docs/v6/other-topics/typescript/)
+
+
+
 ## Git 규칙
 
 - **Commit message**
