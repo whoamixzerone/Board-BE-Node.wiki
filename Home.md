@@ -17,6 +17,11 @@ typeorm도 찾다 보니 공식 깃허브에 후원?이 부족해 메인 개발�
 위의 이슈 내용도 아래의 링크에서 확인할 수 있다.  
 > [공식 깃허브](https://github.com/typeorm/typeorm/issues/3267)
 
+* ORM Issue
+
+**순환 참조 문제**
+typeorm 공식문서에서 entity 클래스 사용 예시를 그대로 따라 만들게 되면, 순환 참조 문제가 발생하게 된다.
+해결 방법은 추후에 알아보고 일단 "/* eslint-disable import/no-cycle */"로 lint 해결 방법으로 하고 넘어간다.
 
 
 ## Git 규칙
