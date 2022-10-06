@@ -23,6 +23,10 @@ typeorm도 찾다 보니 공식 깃허브에 후원?이 부족해 메인 개발�
 typeorm 공식문서에서 entity 클래스 사용 예시를 그대로 따라 만들게 되면, 관계 정의에서 참조로 인해 순환 참조 문제가 발생하게 된다.  
 해결 방법은 추후에 알아보고 일단 "/* eslint-disable import/no-cycle */"로 lint 해결 방법으로 하고 넘어간다.
 
+* 동시성 제어 처리(조회수)
+
+동시성 제어를 위해 데이터베이스의 Transaction, lock을 이용  
+👉 [동시성 제어 처리](https://whoamixzerone.tistory.com/32)
 
 ## Git 규칙
 
